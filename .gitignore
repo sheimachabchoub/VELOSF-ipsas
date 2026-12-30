@@ -22,3 +22,11 @@
 ###> outils locaux ###
 /.claude/
 ###< outils locaux ###
+
+###> démo vidéo ###
+/demo/.venv/
+/demo/out/
+/demo/bin/
+###< démo vidéo ###
+
+__pycache__/

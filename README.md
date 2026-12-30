@@ -1,7 +1,7 @@
 # VéloSF — Sprint 1
 
 Application web de location de vélos en libre-service pour **CycloSfaxcity** (région de Sfax).
-Projet Scrum ISET Sfax. Le Sprint 1 livre le socle : parc administrable (stations, vélos, fournisseurs, techniciens) et accès sécurisé par rôle, avec gestion du profil.
+Mini-projet IPSAS 2026-2027. Le Sprint 1 livre le socle : parc administrable (stations, vélos, fournisseurs, techniciens) et accès sécurisé par rôle, avec gestion du profil.
 
 | ID | User story | Points |
 |----|------------|--------|
@@ -11,6 +11,17 @@ Projet Scrum ISET Sfax. Le Sprint 1 livre le socle : parc administrable (station
 | VS-03 | Gérer un fournisseur (recherche, suppression contrôlée) | 3 |
 | VS-04 | Gérer un technicien (filtre, activation / désactivation) | 3 |
 | VS-06 | Consulter et modifier mon profil | 3 |
+
+## Équipe et origine du projet
+
+VéloSF a été réalisé à l'ISET de Sfax (Sprints 0 et 1) par Khloud Bdiri, Sheima (Chaima) Chabchoub, Boshra Ben Bey, Yesine Chaabouni, Amir Jaziri et Mouhib Bousnina.
+Il est repris à l'IPSAS par trois membres. L'historique Git d'origine est conservé.
+
+| Membre IPSAS | Stories prises en charge |
+|---|---|
+| Chaima Chabchoub | VS-05, VS-06 |
+| Wejden Abdejabbar | VS-01, VS-04 |
+| Youssef Khacherm | VS-02, VS-03 |
 
 ## Stack
 
